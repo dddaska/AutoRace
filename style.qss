@@ -1,0 +1,113 @@
+/* Основное окно */
+QMainWindow, QDialog {
+    background-color: #20252b;
+    color: #eeeeee;
+    font-family: Arial;
+    font-size: 10pt;
+}
+
+/* Надписи */
+QLabel {
+    color: #eeeeee;
+}
+
+/* Заголовки */
+QLabel#titleLabel {
+    color: #ff7043;
+    font-size: 18pt;
+    font-weight: bold;
+    padding: 8px;
+}
+
+/* Поля ввода */
+QLineEdit, QTextEdit, QComboBox, QSpinBox, QDoubleSpinBox {
+    background-color: #303740;
+    color: #ffffff;
+    border: 1px solid #59636f;
+    border-radius: 5px;
+    padding: 7px;
+    selection-background-color: #e65c35;
+}
+
+QLineEdit:focus, QTextEdit:focus, QComboBox:focus {
+    border: 1px solid #ff7043;
+}
+
+/* Кнопки */
+QPushButton {
+    background-color: #e65c35;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 14px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #ff8059;
+}
+
+QPushButton:pressed {
+    background-color: #bd4527;
+}
+
+/* Таблицы */
+QTableWidget {
+    background-color: #292f36;
+    alternate-background-color: #343c45;
+    color: #eeeeee;
+    gridline-color: #505a65;
+    border: 1px solid #59636f;
+    border-radius: 5px;
+    selection-background-color: #a8432c;
+    selection-color: white;
+}
+
+QHeaderView::section {
+    background-color: #3b444e;
+    color: white;
+    padding: 7px;
+    border: none;
+    border-right: 1px solid #59636f;
+    font-weight: bold;
+}
+
+/* Вкладки */
+QTabWidget::pane {
+    border: 1px solid #59636f;
+    background-color: #252b32;
+}
+
+QTabBar::tab {
+    background-color: #343c45;
+    color: white;
+    padding: 9px 16px;
+    margin-right: 2px;
+}
+
+QTabBar::tab:selected {
+    background-color: #e65c35;
+}
+
+/* Полосы прокрутки */
+QScrollBar:vertical {
+    background-color: #20252b;
+    width: 10px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #59636f;
+    border-radius: 4px;
+    min-height: 20px;
+}
+
+QScrollBar:horizontal {
+    background-color: #20252b;
+    height: 10px;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #59636f;
+    border-radius: 4px;
+    min-width: 20px;
+}
